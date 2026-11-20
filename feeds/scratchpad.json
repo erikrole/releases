@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "scratchpad-v1.6.5",
+    "body": "## Better multi-monitor behavior, multi-line items, and quiet updates\n\n- **Multi-monitor pinning:** Starts tucked away on the MacBook display alone, and pins automatically to the bottom corner of an external monitor when connected (drag to either side to pin bottom-left or bottom-right).\n- **Multi-line thoughts:** Pressing Return on a Shift-Return draft now keeps it as one multi-line item, and sending it to Reminders or Asana splits line 1 into the title and the rest into notes.\n- **Automatic cleanup:** Items in Recently Deleted are now automatically removed after a week.\n- **Quieter updates & fixes:** Upgraded AppUpdater with live menu state, fixed a check-off animation race and empty-filter Copy List, cached link detection, and matched Pad menu options with the menu bar.\n",
+    "published_at": "2026-11-20T01:04:04Z",
+    "html_url": "https://github.com/erikrole/releases/releases/tag/scratchpad-v1.6.5",
+    "minimum_macos": "27.0",
+    "assets": [
+      {
+        "name": "Scratchpad.zip",
+        "browser_download_url": "https://github.com/erikrole/releases/releases/download/scratchpad-v1.6.5/Scratchpad.zip",
+        "digest": "sha256:12cd89a4bc6dc3fe4a15bbd7c143f84e2bd3bf32c627200373a63b1263852d1d"
+      }
+    ]
+  },
+  {
     "tag_name": "scratchpad-v1.6.4",
     "body": "## Updates while Scratchpad is open\n\n- **Find updates sooner.** Scratchpad checks while it runs and after your Mac wakes or reconnects.\n- **See when an update is ready.** The menu-bar icon marks an available update, and its menu shows when you can restart.\n- **Install when you quit.** Turn on Install Updates on Quit in the Scratchpad menu to apply a verified update on your next safe quit.\n",
     "published_at": "2026-11-12T03:46:47Z",
