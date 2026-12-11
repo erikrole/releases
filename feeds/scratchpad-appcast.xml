@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Scratchpad Updates</title>
+    <link>https://github.com/erikrole/releases/releases</link>
+    <description>Release notes and downloads for Scratchpad.</description>
+    <item>
+      <title>Scratchpad 1.6.8</title>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.6.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## Easier Scratchpad updates
+- **Update in one window.** Sparkle shows what changed and guides you through installing and restarting Scratchpad.
+- **Choose when to install.** Install from the update window or opt in to updating when you quit.
+</description>
+      <enclosure url="https://github.com/erikrole/releases/releases/download/scratchpad-v1.6.8/Scratchpad-1.6.8-arm64.zip" length="2103486" type="application/octet-stream" sparkle:edSignature="aEZpIToudkEuxGWjZ3fV1qY55xukIeU3UvCKcp+on+IRxZsQUD2zKq/KceI1pxSNU3mqsxxAkek+LeVRNj3LCg==" />
+    </item>
+  </channel>
+</rss>
