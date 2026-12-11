@@ -1,0 +1,16 @@
+[
+  {
+    "tag_name": "v1.3.1",
+    "body": "## Easier Cutdown updates\n- **Update in one window.** Sparkle shows what changed and guides you through installing and restarting Cutdown.\n- **Finish calendar work first.** Updates wait for calendar writes and saves. You can also opt in to installing on ordinary quit.\n",
+    "published_at": "2026-12-11T20:54:47Z",
+    "html_url": "https://github.com/erikrole/cutdown-releases/releases/tag/v1.3.1",
+    "minimum_macos": "27.0",
+    "assets": [
+      {
+        "name": "Cutdown-1.3.1-arm64.zip",
+        "browser_download_url": "https://github.com/erikrole/cutdown-releases/releases/download/v1.3.1/Cutdown-1.3.1-arm64.zip",
+        "digest": "sha256:fe13b42d467cb422021e28aa3ae49f264fc70f7eae0d039f44326b96dae1532c"
+      }
+    ]
+  }
+]
