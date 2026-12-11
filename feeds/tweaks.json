@@ -1,0 +1,16 @@
+[
+  {
+    "tag_name": "v0.1.13",
+    "body": "- Tweaks shows available updates in Sparkle's update window.\n- Install on quit remains optional. Logout, restart, and shutdown do not start updates.\n",
+    "published_at": "2026-12-11T20:23:56Z",
+    "html_url": "https://github.com/erikrole/tweaks/releases/tag/v0.1.13",
+    "minimum_macos": "27.0",
+    "assets": [
+      {
+        "name": "Tweaks-0.1.13-arm64.zip",
+        "browser_download_url": "https://github.com/erikrole/tweaks/releases/download/v0.1.13/Tweaks-0.1.13-arm64.zip",
+        "digest": "sha256:cd6e81c0db3908e82e5c289cb265672a341478543e48d73e2701ba7977680ed4"
+      }
+    ]
+  }
+]
