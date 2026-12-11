@@ -1,0 +1,16 @@
+[
+  {
+    "tag_name": "v0.5.5",
+    "body": "- Remote uses Sparkle for signed app updates. Install on quit remains optional.\n",
+    "published_at": "2026-12-11T18:05:47Z",
+    "html_url": "https://github.com/erikrole/tvbar-releases/releases/tag/v0.5.5",
+    "minimum_macos": "27.0",
+    "assets": [
+      {
+        "name": "TVBar-0.5.5-arm64.zip",
+        "browser_download_url": "https://github.com/erikrole/tvbar-releases/releases/download/v0.5.5/TVBar-0.5.5-arm64.zip",
+        "digest": "sha256:5033da495ceab2cd4677a429756908106a5377af03f42c52302da47a10fc61cb"
+      }
+    ]
+  }
+]
