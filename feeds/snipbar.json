@@ -1,5 +1,19 @@
 [
   {
+    "tag_name": "v0.1.7",
+    "body": "## Easier Expand updates\n- **Update in one window.** Sparkle shows what changed and guides you through installing and restarting Expand.\n- **Save edits before installing.** Expand checks pending changes before it restarts or applies an update on quit.\n",
+    "published_at": "2026-12-11T21:03:48Z",
+    "html_url": "https://github.com/erikrole/snipbar-releases/releases/tag/v0.1.7",
+    "minimum_macos": "27.0",
+    "assets": [
+      {
+        "name": "SnipBar-0.1.7-arm64.zip",
+        "browser_download_url": "https://github.com/erikrole/snipbar-releases/releases/download/v0.1.7/SnipBar-0.1.7-arm64.zip",
+        "digest": "sha256:88feb0f760a1cbe6c021a279c4cb4a983f0319de1e7703717c0cadf35c3c6c40"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.1.6",
     "body": "- Expand uses Sparkle for updates. Install on quit remains optional.\n",
     "published_at": "2026-12-11T18:01:40Z",
