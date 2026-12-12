@@ -1,15 +1,15 @@
 [
   {
-    "tag_name": "v1.4.0",
-    "body": "## Mixes\n- **Combine and filter public calendars.** Open Mixes to pick feeds from Browse or paste a webcal or HTTPS link. Filter games by home or away, day, start time, title or dates, and Cutdown keeps a separate iCloud calendar up to date.\n- **NFL Non-Sunday Games.** A new Browse source with Thursday, Saturday, Monday and holiday NFL games, from ESPN's schedule. Remove its \"Day is not Sunday\" rule to get every game.\n- **Dates rule.** Keep only games from a first date, up to a last date, or both. For example, a Badgers Volleyball mix for just the NCAA tournament.\n- **Games keep their details.** A mixed game links back to its source page, shows in your Mac's time zone, and keeps any alerts you add.\n\n## Also\n- Cutdown now appears in the Dock.\n",
-    "published_at": "2026-12-11T21:25:24Z",
-    "html_url": "https://github.com/erikrole/cutdown-releases/releases/tag/v1.4.0",
+    "tag_name": "v1.5.0",
+    "body": "## Mixes\n- **One calendar for every team.** Each source in a mix has a checkbox, on the mix row and in Edit. Turn a team off to take its upcoming games out of the calendar, and back on to add them again. Its rules and game choices are kept.\n- **Every Badgers sport.** Browse now lists all 23 Badgers sports with a public schedule, including soccer, softball, wrestling, tennis, golf, swimming, cross country, track and rowing.\n- **Search that finds it.** Type \"mens hockey\" or \"track\" and get the right team. Paste a calendar URL into the search box to add it.\n- **Add in one click.** Each Browse row has an Add button, and Browse also lists the calendars you already subscribe to in Apple Calendar.\n",
+    "published_at": "2026-12-12T03:52:32Z",
+    "html_url": "https://github.com/erikrole/cutdown-releases/releases/tag/v1.5.0",
     "minimum_macos": "27.0",
     "assets": [
       {
-        "name": "Cutdown-1.4.0-arm64.zip",
-        "browser_download_url": "https://github.com/erikrole/cutdown-releases/releases/download/v1.4.0/Cutdown-1.4.0-arm64.zip",
-        "digest": "sha256:3118adb7d9cc7fcd42872126bf06ca112ef6a58eff963a62719d6484ab5fabaa"
+        "name": "Cutdown-1.5.0-arm64.zip",
+        "browser_download_url": "https://github.com/erikrole/cutdown-releases/releases/download/v1.5.0/Cutdown-1.5.0-arm64.zip",
+        "digest": "sha256:db3101577b7ef754faea96cc844588279b9617ab930d9dbfe3498bf196f896bf"
       }
     ]
   }
